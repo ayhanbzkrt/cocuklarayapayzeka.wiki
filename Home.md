@@ -12,7 +12,7 @@ Aşağıdaki bağlantıları kullanarak Wiki'deki farklı bölümlere ulaşabili
 
 * [[Kurulum_Rehberi|Kurulum Rehberi]]
 * [[Ozellikler|Özellikler]]
-* [[Ders_Icerikleri|Ders İçerikleri ve Müfredat]]
+* [[[Ders_İcerikleri](https://github.com/ayhanbzkrt/cocuklarayapayzeka/wiki/Ders_%C4%B0cerikleri)|Ders İçerikleri ve Müfredat]]
 * [[Katkida_Bulunma|Katkıda Bulunma Rehberi]]
 * [[Sikca_Sorulan_Sorular|Sıkça Sorulan Sorular (SSS)]]
 * [[Gelistirme_Notlari|Geliştirme Notları ve Yapı]]
